@@ -1,7 +1,7 @@
 # Cyberpunk
 
 A dark theme pack for [Cojudge](https://github.com/cojudge/cojudge): acid yellow,
-hot pink and teal on deep violet-black, with a matching code-editor theme.
+hot pink and teal on red-tinted black, with a matching code-editor theme.
 
 ## Install
 
